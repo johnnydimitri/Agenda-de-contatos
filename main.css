@@ -1,0 +1,21 @@
+header, body {
+    background-color: rgb(87, 88, 141);
+}
+
+header {
+    display: flex;
+}
+
+header img {
+    padding-right: 16px;
+}
+
+.container th {
+    padding-right: 64px;
+    padding-top: 16px;
+}
+
+.container td {
+    background-color: rgb(36, 56, 112);
+    color: rgb(255, 226, 98);
+}
